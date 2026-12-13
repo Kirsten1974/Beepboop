@@ -15,13 +15,13 @@ namespace AH2715
         private int redBerryCount;
         private int blueBerryCount;
         private int wormCount;
-        
-       
+
+
         public void AddItem(ItemType item)
         {
-            if(item == ItemType.Stick) 
+            if (item == ItemType.Stick)
             {
-                stickCount++; 
+                stickCount++;
                 stickCountText.GetComponent<TMP_Text>().text = "" + stickCount; // adapted from a tutorial
                 Debug.Log(stickCount + " " + "stick/s");
             }
@@ -50,17 +50,5 @@ namespace AH2715
                 Debug.Log(wormCount + " " + "worm/s");
             }
         }
-        // Start is called once before the first execution of Update after the MonoBehaviour is created
-        void Start()
-        {
-            
-        }
-
-        // Update is called once per frame
-        void Update()
-        {
-
-        }
     }
-
 }

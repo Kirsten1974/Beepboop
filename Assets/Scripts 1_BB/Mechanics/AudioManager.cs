@@ -13,11 +13,4 @@ public class AudioManager : MonoBehaviour
         player = GameObject.FindGameObjectWithTag("Player");
         beep.PlayOneShot(test);
     }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 }
-;
