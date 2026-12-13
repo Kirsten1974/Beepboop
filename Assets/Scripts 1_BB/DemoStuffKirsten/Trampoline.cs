@@ -23,12 +23,7 @@ namespace AH2715
                 other.attachedRigidbody.AddForce(transform.up * thrust, ForceMode2D.Impulse);
                 ping.PlayAudio();
             }
-            // Update is called once per frame
-            /*void Update()
-            {
-
-            }
-
+            /*
             private void FixedUpdate()
             {
                 ball.AddForce(transform.up * thrust, ForceMode2D.Impulse); Accidentally worked for the trap door by keeping the bar in place

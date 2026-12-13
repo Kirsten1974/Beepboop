@@ -14,10 +14,7 @@ namespace AH2715
         {
             audioSound = GetComponent<AudioSource>();
         }
-        void Start()
-        {
-
-        }
+        
         public void PlayAudio()
         {
             audioSound.clip = sound;
